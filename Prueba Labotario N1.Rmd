@@ -30,3 +30,9 @@ plot(pressure)
 ```
 
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
+
+############### Primer Paso 
+
+# library(readr)
+# epa_http <- read_table("epa-http.csv", col_names = FALSE)
+# View(epa_http)
